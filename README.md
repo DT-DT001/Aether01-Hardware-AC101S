@@ -4,6 +4,27 @@
 
 [下载完整资料（ZIP）](https://github.com/DT-DT001/Aether01-Hardware-AC101S/archive/refs/heads/main.zip) · [下载 AC101S 固件](https://github.com/DT-DT001/Aether01-AC101S-/releases) · [AC101S 固件源码](https://github.com/DT-DT001/Aether01-AC101S-#readme) · [许可与署名](NOTICE.md)
 
+## 产品动画
+
+<table>
+<tr>
+<th width="50%">整机外观 · 11 秒</th>
+<th width="50%">机身细节与内部结构 · 21 秒</th>
+</tr>
+<tr>
+<td>
+
+https://github.com/user-attachments/assets/1e6ff978-d480-4f49-959e-68ba20aeaecd
+
+</td>
+<td>
+
+https://github.com/user-attachments/assets/527b8997-69ee-4e62-8166-4ab035253243
+
+</td>
+</tr>
+</table>
+
 ## 硬件架构
 
 [![以太01 AC101S 硬件框图，展示 ESP32-S31 与各外设的信号和供电连接](docs/images/hardware-block-diagram.png)](docs/images/hardware-block-diagram.png)
