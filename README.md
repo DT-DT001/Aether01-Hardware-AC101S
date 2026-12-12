@@ -29,8 +29,6 @@ https://github.com/user-attachments/assets/527b8997-69ee-4e62-8166-4ab035253243
 
 [![以太01 AC101S 硬件框图，展示 ESP32-S31 与各外设的信号和供电连接](docs/images/hardware-block-diagram.png)](docs/images/hardware-block-diagram.png)
 
-**关机供电**。TG29-ESP 的 RTC LDO 输出 `VCC_RTC` 为 PCF85063 供电，并直接连接 IMU 和气压计的 `SS_VDD`。仅电池供电时，TG29 完成整机关机后关闭主控的 `DCDC2 / ESP_3V3`，RTC 和两颗传感器仍有供电。正常软件关机先让两颗传感器进入低功耗并回读确认，再向 TG29 发送关机命令。 [原理图第 1、5 页](<硬件资料（AC101S）/原理图/SCH_DT_Aether01_SCH(AC101S).pdf>) · [固件电源域说明](https://github.com/DT-DT001/Aether01-AC101S-/blob/main/docs/hardware/io-power-map.zh_CN.md)
-
 ## 固件界面
 
 ![以太01的桌面和应用列表](docs/images/01-desktop-drawer.png)
